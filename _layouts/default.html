@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title == "Cardamom" %}Cardamom{% else %}{{ page.title }} · Cardamom{% endif %}</title>
+<link rel="icon" href="/logo.png">
+<style>
+:root { color-scheme: light dark; --bg: #f7f2e7; --card: #fffdf8; --text: #1f2430; --muted: #5d5a52; --link: #24479a; --line: #d9d0bd; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14161c; --card: #1e212a; --text: #f1ede3; --muted: #b3aea2; --link: #9db8ff; --line: #3a3e4a; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 -apple-system, system-ui, sans-serif; }
+header, main { max-width: 40rem; margin: 0 auto; padding: 1.25rem; box-sizing: border-box; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+header a.home { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; }
+header img { width: 36px; height: 36px; }
+main { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: .5rem 1.5rem 1.5rem; width: calc(100% - 2rem); margin-bottom: 3rem; }
+h1 { line-height: 1.2; } h2 { margin-top: 2rem; font-size: 1.2rem; line-height: 1.3; }
+a { color: var(--link); } .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<header><a class="home" href="/"><img src="/logo.png" alt="">Cardamom</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></header>
+<main>{{ content }}</main>
+</body>
+</html>
