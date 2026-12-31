@@ -4,7 +4,7 @@ title: Support
 ---
 # Support
 
-**Email:** [SUPPORT EMAIL]
+**Email:** [cardamom@alanbergsneider.com](mailto:cardamom@alanbergsneider.com)
 
 **Found a bug?** In the app, open Settings and tap **Report a bug**. We can't reply to those reports, so email us if you'd like an answer.
 

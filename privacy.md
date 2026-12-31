@@ -4,7 +4,7 @@ title: Privacy policy
 ---
 # Privacy policy
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026
 
 Cardamom has no accounts, ads, analytics or tracking. Your sets stay on your iPhone unless you share them. The only thing the app sends to us is a bug report, and only when you tap Send.
 
@@ -44,4 +44,4 @@ If this policy changes, the new version will appear here with a new date.
 
 ## Contact
 
-[SUPPORT EMAIL]
+[cardamom@alanbergsneider.com](mailto:cardamom@alanbergsneider.com)
