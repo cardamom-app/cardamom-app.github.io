@@ -12,11 +12,11 @@ title: Support
 
 1. On Quizlet's website, open the set and choose **Print**.
 2. Pick the **Table** layout and save it as a PDF.
-3. In Cardamom, choose **Import**, then **Quizlet**, and pick the PDF.
+3. In Cardamom, tap **+** on the Sets screen, choose **Import**, then **Quizlet**, and pick the PDF. If you have no sets yet, tap **Import a set** instead.
 
 ## Sharing a set with a friend
 
-Open the set and tap the share button. Your friend needs Cardamom to open the file. Pictures and recordings go along; your progress doesn't.
+Open the set, tap the **⋯** menu at the top, then choose **Share** and **Cardamom set**. Your friend needs Cardamom to open the file. Pictures and recordings go along; your progress doesn't.
 
 ## Moving to a new iPhone
 
