@@ -28,7 +28,7 @@ If you turn on the daily reminder, your iPhone schedules it itself. Nothing is s
 
 ## Team games
 
-When you host a team game, your iPhone talks directly to players on the same Wi-Fi. They see the set's name, its questions, the scores and the names players type in. None of it is sent to us.
+When you host a team game, your iPhone talks directly to players nearby. iPhones close by can see that your game is open, with your name if you typed one and the set's name. Players see the set's name, its questions, the scores and the names players type in. None of it is sent to us.
 
 ## Sharing
 

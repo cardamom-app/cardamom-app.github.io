@@ -28,7 +28,9 @@ In iPhone Settings, find Cardamom under Apps and allow notifications. Cardamom a
 
 ## Friends can't join a team game
 
-Everyone needs to be on the same Wi-Fi, and Cardamom needs permission to use the local network. Some school and office networks stop phones from talking to each other. A personal hotspot usually works there.
+Keep Wi-Fi turned on and stay close together. You don't need to be on the same network. Cardamom also needs permission to use the local network: in iPhone Settings, find Cardamom under Apps and turn on Local Network.
+
+Someone playing in a browser does need to be on the same Wi-Fi as the host. Some school and office networks stop phones from talking to each other. A personal hotspot usually works there.
 
 ## Deleting your data
 
